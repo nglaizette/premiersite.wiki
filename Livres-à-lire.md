@@ -13,3 +13,7 @@ by Anatoly Volkhover (Author)
 * Search system design on YT
 
 * Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems 1st Edition 
+
+# Recherche opérationnelle
+x F. S. Hillier and G. J. Lieberman, Introduction to Operations Research (9th Edition), McGraw-Hill, 2010.
+http://courses.washington.edu/inde411/
